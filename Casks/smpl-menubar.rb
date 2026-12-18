@@ -1,6 +1,6 @@
 cask "smpl-menubar" do
-  version "1.3.1"
-  sha256 "8f29cbcc536bb425b3a17d1bc7f98cad171c09a0ae90080e468a794c14d53675"
+  version "1.3.2"
+  sha256 "bb372086600684f8668fb8cbae9d6de466e4d9918238c6829d5a52de12ed542e"
 
   url "https://github.com/TechSupportz/smpl-menubar/releases/download/v#{version}/smpl-menubar-#{version}-universal.zip"
   name "smpl.menubar"
