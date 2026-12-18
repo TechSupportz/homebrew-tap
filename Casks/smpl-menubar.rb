@@ -1,12 +1,13 @@
 cask "smpl-menubar" do
-  version "1.2.0"
-  sha256 "a8aef065d962ba9a7805d2580e3e9adba4a2db3c24da2db7a64adae0d3ffc1d9"
+  version "1.3.0"
+  sha256 "90f5fed87eab6c16b7cd42f195edb3a090b53dad5829afeffaf1071e9f342da3"
 
   url "https://github.com/TechSupportz/smpl-menubar/releases/download/v#{version}/smpl-menubar-#{version}-universal.zip"
   name "smpl.menubar"
   desc "Hide and arrange menu bar icons"
   homepage "https://github.com/TechSupportz/smpl-menubar"
 
+  auto_updates true
   depends_on macos: :golden_gate
 
   app "smpl.menubar.app"
